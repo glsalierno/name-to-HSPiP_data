@@ -4,6 +4,8 @@
 
 This repository provides scripts to retrieve CAS numbers, IUPAC names, and SMILES from compound names via the PubChem API, then compute Hansen Solubility Parameters (HSP) using the HSPiP software. It includes chemical validation ("chemical wisdom") for corrections and warnings, with MATLAB-Python integration.
 
+Landing page: [name-to-HSPiP_data site](https://glsalierno.github.io/name-to-HSPiP_data/) (published from `site/` once GitHub Pages is enabled).
+
 ## About the Repository
 - **Purpose**: Automate conversion of compound names to chemical identifiers (via PubChem) and HSP values (via HSPiP CLI).
 - **Key Features**: API lookups, SMILES validation, retries for mismatches, and "chemical wisdom" for common errors (e.g., alkene/alkane checks).
